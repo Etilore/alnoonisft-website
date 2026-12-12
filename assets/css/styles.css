@@ -45,8 +45,9 @@ p{margin:0}
 /* Header */
 .header{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s var(--ease),box-shadow .35s var(--ease),border-color .35s}
 .header .nav{height:84px;display:flex;align-items:center;justify-content:space-between;gap:24px;transition:height .35s var(--ease)}
-.logo{display:flex;align-items:center;padding:8px 12px;background:#fff;border-radius:10px;box-shadow:0 6px 24px rgba(6,26,41,.18)}
-.logo img{width:236px}
+.logo{position:relative;display:flex;align-items:center}
+.logo img{width:236px;transition:opacity .35s var(--ease)}
+.logo .logo-on-light{position:absolute;left:0;top:50%;transform:translateY(-50%);opacity:0}
 .nav-items{display:flex;align-items:center;gap:32px}
 .nav-items>a:not(.btn){position:relative;color:rgba(255,255,255,.86);font-size:.9rem;font-weight:550;transition:color .2s}
 .nav-items>a:not(.btn)::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--red);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
@@ -56,7 +57,8 @@ p{margin:0}
 .menu svg{width:26px;height:26px}
 .header.scrolled{background:rgba(245,242,236,.92);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line),0 10px 30px rgba(6,26,41,.06)}
 .header.scrolled .nav{height:72px}
-.header.scrolled .logo{box-shadow:none;padding-inline:0;background:transparent}
+.header.scrolled .logo .logo-on-dark{opacity:0}
+.header.scrolled .logo .logo-on-light{opacity:1}
 .header.scrolled .nav-items>a:not(.btn){color:var(--ink)}
 .header.scrolled .menu{background:rgba(16,47,69,.08);color:var(--navy)}
 
@@ -191,7 +193,7 @@ a.ccard:hover{border-color:rgba(255,138,128,.6);background:rgba(255,255,255,.08)
 /* Footer */
 .footer{background:#04131f;color:rgba(255,255,255,.7)}
 .footer-main{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:44px 0}
-.footer-logo{padding:8px 12px;background:#fff;border-radius:10px}
+.footer-logo{display:block}
 .footer-logo img{width:220px}
 .footer-links{display:flex;flex-wrap:wrap;gap:26px;margin:0;padding:0;list-style:none;font-size:.9rem;font-weight:550}
 .footer-links a:hover{color:#fff}
@@ -238,7 +240,6 @@ a.ccard:hover{border-color:rgba(255,138,128,.6);background:rgba(255,255,255,.08)
   .wrap{width:calc(100% - 36px)}
   .header .nav,.header.scrolled .nav{height:68px}
   .logo img{width:min(190px,52vw)}
-  .logo{padding:6px 9px}
   .hero-inner{padding-top:120px}
   .hero-media img{object-position:72% center}
   .hero-media::after{background:linear-gradient(0deg,rgba(6,26,41,.96) 0%,rgba(6,26,41,.75) 55%,rgba(6,26,41,.35) 100%)}
