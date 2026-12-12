@@ -1,41 +1,299 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f7f5">
-  <meta name="description" content="Alnoon International provides shipping, forwarding, land transport, freight handling and logistics services from Dubai, UAE. Serving clients since 1982.">
-  <title>Alnoon International — Freight, Forwarding &amp; Transport</title>
-  <link rel="icon" type="image/png" href="assets/alnoonisftlogo.png">
-  <style>
-    :root{--navy:#102f45;--navy-deep:#082234;--red:#e7463b;--ink:#162c3a;--muted:#65747b;--paper:#f6f7f5;--white:#fff;--line:#dce2e0;--max:1220px;--ease:cubic-bezier(.2,.7,.2,1)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;color:var(--ink);background:var(--paper);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}img{display:block;max-width:100%}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 52px));margin-inline:auto}.overline{margin:0 0 13px;color:var(--red);font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.button{min-height:52px;padding:0 22px;display:inline-flex;align-items:center;justify-content:center;border:1px solid transparent;border-radius:3px;font-size:.91rem;font-weight:750;transition:background .2s var(--ease),color .2s var(--ease),transform .2s var(--ease)}.button:hover{transform:translateY(-2px)}.button-red{background:var(--red);color:#fff}.button-red:hover{background:#c8362d}.button-line{border-color:rgba(16,47,69,.35);color:var(--navy)}.button-line:hover{background:var(--navy);border-color:var(--navy);color:#fff}
-    .header{position:sticky;top:0;z-index:30;background:rgba(246,247,245,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(16,47,69,.1)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:28px}.logo{width:286px}.logo img{width:100%;height:auto}.nav-items{display:flex;align-items:center;gap:34px}.nav-items>a:not(.button){font-size:.88rem;font-weight:700;color:#455761;transition:color .18s}.nav-items>a:not(.button):hover{color:var(--red)}.nav-items .button{min-height:44px;padding-inline:18px}.menu{display:none;padding:8px;border:0;background:none;color:var(--navy);cursor:pointer}.menu svg{width:27px;height:27px}
-    .hero{padding:46px 0 54px}.hero-grid{display:grid;grid-template-columns:.91fr 1.09fr;min-height:560px;background:#fff;border-radius:5px;overflow:hidden;box-shadow:0 20px 55px rgba(16,47,69,.08)}.hero-copy{padding:clamp(44px,6vw,82px);display:flex;flex-direction:column;align-items:flex-start;justify-content:center}.hero-copy .overline{display:flex;align-items:center;gap:11px}.hero-copy .overline:before{content:"";width:24px;height:2px;background:var(--red)}.hero h1{max-width:570px;margin:0;color:var(--navy);font-size:clamp(3rem,5.5vw,5.3rem);line-height:.99;letter-spacing:-.065em;font-weight:760}.hero h1 em{color:var(--red);font-style:normal}.hero-text{max-width:460px;margin:23px 0 28px;color:#5d6b73;font-size:1.08rem;line-height:1.75}.hero-actions{display:flex;flex-wrap:wrap;gap:12px}.hero-caption{display:flex;align-items:center;gap:12px;margin-top:37px;color:#64747c;font-size:.83rem;font-weight:650}.hero-caption strong{color:var(--navy);font-size:.92rem}.hero-caption:before{content:"";width:30px;height:1px;background:var(--red)}.hero-photo{position:relative;min-height:100%;background:#b9c6c8}.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% center}.photo-label{position:absolute;right:20px;bottom:20px;display:flex;align-items:center;gap:10px;padding:11px 15px;background:rgba(8,34,52,.86);color:#fff;font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase}.photo-label:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red)}
-    .intro-band{padding:0 0 79px}.intro-row{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:50px;padding:23px 0 0;border-top:1px solid var(--line)}.intro-label{color:var(--navy);font-size:1.03rem;font-weight:760}.intro-text{max-width:590px;margin:0;color:var(--muted);font-size:.97rem}
-    .services{padding:91px 0 104px;background:var(--navy);color:#fff}.services-head{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end;margin-bottom:40px}.services .overline{color:#ff847a}.services h2{max-width:600px;margin:0;font-size:clamp(2.35rem,4.2vw,4rem);line-height:1.04;letter-spacing:-.05em}.services-lead{max-width:430px;margin:0 0 4px;color:#cad6dc;font-size:1rem}.mode-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.mode-card{position:relative;min-height:352px;overflow:hidden;background:#1d4358;border-radius:4px}.mode-image{position:absolute;inset:0;background-repeat:no-repeat;background-size:300% 200%;transition:transform .55s var(--ease)}.mode-card:hover .mode-image{transform:scale(1.045)}.mode-road{background-image:url("assets/service-scenes.webp");background-position:0 0}.mode-air{background-image:url("assets/service-scenes.webp");background-position:100% 0}.mode-sea{background-image:url("assets/service-scenes.webp");background-position:0 100%}.mode-card:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,26,40,.92),rgba(5,26,40,.08) 75%)}.mode-info{position:absolute;z-index:1;left:24px;right:24px;bottom:23px}.mode-info span{display:block;margin-bottom:7px;color:#ff9188;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.mode-info h3{margin:0;font-size:1.55rem;line-height:1.18;letter-spacing:-.025em}.mode-info p{max-width:330px;margin:8px 0 0;color:#d5e0e5;font-size:.91rem;line-height:1.5}
-    .support{padding:91px 0 102px}.support-head{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:34px}.support-head h2{max-width:600px;margin:0;color:var(--navy);font-size:clamp(2.15rem,3.8vw,3.55rem);line-height:1.04;letter-spacing:-.05em}.support-head p{max-width:370px;margin:0;color:var(--muted);font-size:.96rem}.support-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.support-card{display:grid;grid-template-columns:174px 1fr;min-height:154px;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:4px;transition:border-color .2s,transform .2s var(--ease)}.support-card:hover{transform:translateY(-2px);border-color:#aab9be}.support-image{min-height:100%;background-repeat:no-repeat;background-size:300% 200%;background-color:#d3dddf}.support-clearance{background-image:url("assets/service-scenes.webp");background-position:50% 0}.support-warehouse{background-image:url("assets/service-scenes.webp");background-position:50% 100%}.support-handling{background-image:url("assets/service-scenes.webp");background-position:100% 100%}.support-packaging{background-image:url("assets/industrial-packaging.webp");background-position:center;background-size:cover}.support-info{padding:22px 23px;display:flex;flex-direction:column;justify-content:center}.support-info h3{margin:0;color:var(--navy);font-size:1.06rem;line-height:1.3;letter-spacing:-.015em}.support-info p{margin:8px 0 0;color:var(--muted);font-size:.9rem;line-height:1.55}
-    .story{position:relative;overflow:hidden;background:#e8edeb}.story-grid{display:grid;grid-template-columns:1.04fr .96fr;min-height:445px}.story-photo{position:relative;min-height:420px;background-color:#bed0d1;background-image:url("assets/service-scenes.webp");background-size:300% 200%;background-position:0 100%;background-repeat:no-repeat}.story-copy{padding:clamp(38px,6vw,76px);display:flex;flex-direction:column;justify-content:center}.story-copy h2{max-width:500px;margin:0;color:var(--navy);font-size:clamp(2.2rem,4vw,3.8rem);line-height:1.03;letter-spacing:-.055em}.story-copy p:not(.overline){max-width:510px;margin:18px 0 0;color:#5c6c73;font-size:1rem}.since{display:flex;align-items:center;gap:17px;margin-top:29px;padding-top:24px;border-top:1px solid #cbd5d3}.since strong{color:var(--red);font-size:2.65rem;line-height:1;letter-spacing:-.06em}.since span{max-width:220px;color:#53656c;font-size:.86rem;line-height:1.4;font-weight:650}
-    .mission{padding:72px 0;background:var(--red);color:#fff}.mission-inner{display:grid;grid-template-columns:.55fr 1.45fr;gap:36px;align-items:center}.mission .overline{margin:0;color:#ffe1de}.mission h2{max-width:820px;margin:0;font-size:clamp(1.65rem,3vw,2.65rem);line-height:1.24;letter-spacing:-.035em}
-    .contact{padding:93px 0 96px;background:var(--paper)}.contact-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:80px}.contact-copy h2{max-width:500px;margin:0;color:var(--navy);font-size:clamp(2.45rem,4.5vw,4.25rem);line-height:.99;letter-spacing:-.06em}.contact-copy>p:not(.overline){max-width:420px;margin:18px 0 24px;color:var(--muted);font-size:1rem}.contact-details{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}.detail{padding:19px 18px 18px 0;border-bottom:1px solid var(--line)}.detail:nth-child(2n){padding-left:19px;border-left:1px solid var(--line)}.detail.wide{grid-column:1/-1;border-left:0;padding-left:0}.detail-label{display:block;margin-bottom:5px;color:#7a888e;font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.detail a,.detail p{margin:0;color:var(--navy);font-size:.96rem;font-weight:670;overflow-wrap:anywhere}.detail a:hover{color:var(--red)}.contact-ask{margin-top:25px;padding:21px 22px;background:#fff;border-left:3px solid var(--red);color:#617078;font-size:.91rem}.contact-ask strong{display:block;margin-bottom:4px;color:var(--navy)}
-    .footer{background:var(--navy-deep);color:#d0dce1}.footer-main{padding:34px 0;display:flex;align-items:center;justify-content:space-between;gap:30px}.footer-logo{width:250px;padding:8px;background:#fff;border-radius:3px}.footer-logo img{width:100%}.footer-main p{max-width:370px;margin:0;color:#aebfc7;font-size:.87rem}.footer-links{display:flex;gap:22px}.footer-links a{font-size:.84rem;font-weight:650}.footer-links a:hover{color:#fff}.footer-bottom{padding:15px 0;border-top:1px solid rgba(255,255,255,.14);color:#a8bac3;font-size:.8rem}.footer-bottom .wrap{display:flex;justify-content:space-between;gap:20px}
-    @media(max-width:980px){.logo{width:250px}.nav-items{gap:22px}.hero-grid{grid-template-columns:1fr 1fr;min-height:500px}.hero-copy{padding:42px}.hero h1{font-size:clamp(3rem,6vw,4.4rem)}.mode-card{min-height:310px}.support-card{grid-template-columns:135px 1fr}.support-info{padding:19px}.contact-grid{gap:46px}}
-    @media(max-width:680px){.wrap{width:calc(100% - 36px)}.nav{height:70px}.logo{width:min(240px,68vw)}.menu{display:block}.nav-items{position:absolute;left:0;right:0;top:70px;display:none;flex-direction:column;align-items:stretch;gap:0;padding:8px 18px 18px;background:var(--paper);border-bottom:1px solid var(--line);box-shadow:0 15px 25px rgba(8,34,52,.1)}.nav-items.open{display:flex}.nav-items>a:not(.button){padding:12px 8px;border-bottom:1px solid #e1e6e4}.nav-items .button{margin-top:10px}.hero{padding:18px 0 36px}.hero-grid{grid-template-columns:1fr;min-height:0}.hero-copy{padding:39px 25px 34px;grid-row:2}.hero h1{font-size:clamp(3rem,13vw,4.6rem)}.hero-text{font-size:1rem;margin:17px 0 22px}.hero-photo{min-height:315px;grid-row:1}.hero-photo img{object-position:69% center}.photo-label{right:12px;bottom:12px;padding:9px 12px}.hero-caption{margin-top:25px}.intro-band{padding-bottom:60px}.intro-row{grid-template-columns:1fr;gap:8px;padding-top:18px}.services{padding:69px 0 74px}.services-head{grid-template-columns:1fr;gap:15px;margin-bottom:25px}.services h2{font-size:2.75rem}.services-lead{font-size:.94rem}.mode-grid{grid-template-columns:1fr;gap:11px}.mode-card{min-height:245px}.mode-info{left:19px;right:19px;bottom:18px}.mode-info h3{font-size:1.4rem}.support{padding:68px 0 73px}.support-head{display:block;margin-bottom:24px}.support-head h2{font-size:2.6rem}.support-head p{margin-top:13px}.support-grid{grid-template-columns:1fr;gap:10px}.support-card{grid-template-columns:124px 1fr;min-height:138px}.support-info{padding:16px}.support-info p{font-size:.85rem}.story-grid{grid-template-columns:1fr}.story-photo{min-height:280px}.story-copy{padding:35px 25px 40px}.story-copy h2{font-size:2.8rem}.mission{padding:53px 0}.mission-inner{grid-template-columns:1fr;gap:12px}.mission h2{font-size:1.8rem}.contact{padding:70px 0}.contact-grid{grid-template-columns:1fr;gap:34px}.contact-copy h2{font-size:3.1rem}.contact-details{grid-template-columns:1fr}.detail:nth-child(2n){padding-left:0;border-left:0}.detail.wide{grid-column:auto}.footer-main{align-items:flex-start;flex-direction:column;gap:18px;padding:28px 0}.footer-logo{width:225px}.footer-links{flex-wrap:wrap;gap:15px}.footer-bottom .wrap{flex-direction:column;gap:3px}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alnoon International — Shipping, Forwarding &amp; Transport in Dubai</title>
+  <meta name="description" content="Alnoon International provides land transport, air and ocean freight, customs clearance, warehousing and industrial packaging from Dubai, UAE. Serving clients since 1982.">
+  <meta name="theme-color" content="#061a29">
+  <link rel="canonical" href="https://alnoonisft.com/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alnoon International">
+  <meta property="og:title" content="Alnoon International — Shipping, Forwarding &amp; Transport">
+  <meta property="og:description" content="Land, air and ocean freight with customs, warehousing and packaging support. Dubai-based, serving clients since 1982.">
+  <meta property="og:url" content="https://alnoonisft.com/">
+  <meta property="og:image" content="https://alnoonisft.com/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/img/hero.webp" imagesrcset="assets/img/hero-1200.webp 1200w, assets/img/hero.webp 2400w" imagesizes="100vw">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.remove('no-js')</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Alnoon International",
+    "legalName": "Al Noon International Shipping, Forwarding and Land Transport",
+    "url": "https://alnoonisft.com/",
+    "logo": "https://alnoonisft.com/assets/alnoonisftlogo.png",
+    "foundingDate": "1982",
+    "email": "info@alnoonisft.com",
+    "telephone": "+971 4 396 7044",
+    "address": {
+      "@type": "PostalAddress",
+      "postOfficeBoxNumber": "6177",
+      "addressLocality": "Dubai",
+      "addressCountry": "AE"
+    },
+    "areaServed": "AE",
+    "description": "Land transportation, air and ocean freight, customs clearance, warehousing and distribution, cargo handling, removals and industrial packaging from Dubai."
+  }
+  </script>
 </head>
 <body>
-  <header class="header"><nav class="nav wrap" aria-label="Main navigation"><a class="logo" href="#home" aria-label="Alnoon International home"><img src="assets/alnoonisftlogo.png" alt="Alnoon International — Shipping, Forwarding &amp; Transport"></a><button class="menu" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-items"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button><div class="nav-items" id="nav-items"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a class="button button-red" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Start an enquiry</a></div></nav></header>
-  <main>
-    <section class="hero" id="home"><div class="wrap hero-grid"><div class="hero-copy"><p class="overline">Shipping · Forwarding · Transport</p><h1>Freight that moves <em>with you.</em></h1><p class="hero-text">A Dubai-based logistics team connecting road, air and ocean freight with the coordination and care your cargo deserves.</p><div class="hero-actions"><a class="button button-red" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Talk to our team</a><a class="button button-line" href="#services">Explore services</a></div><div class="hero-caption"><strong>Alnoon International</strong><span>Serving clients since 1982</span></div></div><div class="hero-photo"><img src="assets/hero-logistics.webp" alt="A container truck on a UAE highway near Dubai's port and skyline"><div class="photo-label">Dubai, United Arab Emirates</div></div></div></section>
-    <section class="intro-band"><div class="wrap intro-row"><div class="intro-label">One partner across the freight journey.</div><p class="intro-text">From land transportation to freight forwarding, customs brokerage, warehousing and cargo care, Alnoon brings essential logistics services together.</p></div></section>
-    <section class="services" id="services"><div class="wrap"><div class="services-head"><div><p class="overline">Our services</p><h2>Choose the route. We’ll help with the rest.</h2></div><p class="services-lead">Explore our core freight services and the support that keeps cargo moving through each stage.</p></div><div class="mode-grid"><article class="mode-card"><div class="mode-image mode-road" role="img" aria-label="Container trucks on a Dubai road"></div><div class="mode-info"><span>01 · Land</span><h3>Land transportation</h3><p>Container and loose cargo transport across the UAE.</p></div></article><article class="mode-card"><div class="mode-image mode-air" role="img" aria-label="Cargo aircraft departing from an airport"></div><div class="mode-info"><span>02 · Air</span><h3>Air freight</h3><p>Air cargo solutions for shipments moving on a tighter schedule.</p></div></article><article class="mode-card"><div class="mode-image mode-sea" role="img" aria-label="Container ship approaching a seaport"></div><div class="mode-info"><span>03 · Ocean</span><h3>Ocean freight</h3><p>Sea freight support for cargo moving through port and shipping networks.</p></div></article></div></div></section>
-    <section class="support"><div class="wrap"><div class="support-head"><div><p class="overline">Beyond the route</p><h2>Practical support at every stage.</h2></div><p>Our related logistics services help coordinate the details around your shipment.</p></div><div class="support-grid"><article class="support-card"><div class="support-image support-clearance" role="img" aria-label="Cargo clearance documents reviewed at a port"></div><div class="support-info"><h3>Customs clearance</h3><p>Customs brokerage support to help shipments move through clearance.</p></div></article><article class="support-card"><div class="support-image support-warehouse" role="img" aria-label="Pallets organized in a warehouse"></div><div class="support-info"><h3>Warehousing &amp; distribution</h3><p>Storage and distribution support between stages of the journey.</p></div></article><article class="support-card"><div class="support-image support-handling" role="img" aria-label="Industrial equipment being handled and packed"></div><div class="support-info"><h3>Cargo handling &amp; packing</h3><p>Careful cargo handling and packing for goods in transit.</p></div></article><article class="support-card"><div class="support-image support-packaging" role="img" aria-label="Industrial machinery secured inside an export crate"></div><div class="support-info"><h3>Industrial packaging</h3><p>Protective packaging for equipment and industrial cargo.</p></div></article></div></div></section>
-    <section class="story" id="about"><div class="story-grid"><div class="story-photo" role="img" aria-label="Freight vessels and port cranes at sea"></div><div class="story-copy"><p class="overline">About Alnoon</p><h2>Built on experience. Focused on what’s next.</h2><p>Al Noon International Shipping, Forwarding and Land Transport is a Dubai-based organization that began operations in 1982. Our services span land transportation, air and ocean cargo handling, customs brokerage, warehousing and distribution, removals and industrial packaging.</p><p>Our team encourages independent thinking, innovation and close collaboration in service of our clients.</p><div class="since"><strong>1982</strong><span>Operations began in Dubai. A history shaped by service and steady progress.</span></div></div></div></section>
-    <section class="mission"><div class="wrap mission-inner"><p class="overline">Our mission</p><h2>To move goods with care, clarity and dependability—and earn trust with every shipment.</h2></div></section>
-    <section class="contact" id="contact"><div class="wrap contact-grid"><div class="contact-copy"><p class="overline">Get in touch</p><h2>Let’s move your shipment forward.</h2><p>Speak with our Dubai team about land transport, freight forwarding, clearance or cargo handling.</p><a class="button button-red" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Email our team</a></div><div><div class="contact-details"><div class="detail"><span class="detail-label">Call us</span><a href="tel:+97143967044">+971 4 396 7044</a></div><div class="detail"><span class="detail-label">General enquiries</span><a href="mailto:info@alnoonisft.com">info@alnoonisft.com</a></div><div class="detail wide"><span class="detail-label">Dubai office</span><p>Alnoon International Shipping, Forwarding and Land Transport<br>PO Box 6177, Dubai, United Arab Emirates</p></div></div><div class="contact-ask"><strong>Planning a shipment?</strong>Include your cargo type, origin and destination in your message so our team can direct your enquiry.</div></div></div></section>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="header" id="top">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="logo" href="#home" aria-label="Alnoon International home">
+        <img src="assets/alnoonisftlogo.png" width="368" height="70" alt="Alnoon International — Shipping, Forwarding &amp; Transport">
+      </a>
+      <button class="menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="nav-items">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <div class="nav-items" id="nav-items">
+        <a href="#services">Services</a>
+        <a href="#process">How we work</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-red btn-sm" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Start an enquiry</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media">
+        <img src="assets/img/hero.webp" srcset="assets/img/hero-1200.webp 1200w, assets/img/hero.webp 2400w" sizes="100vw" width="2400" height="1029" fetchpriority="high"
+             alt="A container truck on a UAE coastal highway at dusk, with port cranes on the horizon">
+      </div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow reveal">Shipping · Forwarding · Transport</p>
+        <h1 id="hero-title" class="reveal" data-delay="1">Freight that moves <em>with you.</em></h1>
+        <p class="hero-lead reveal" data-delay="2">A Dubai-based logistics team connecting road, air and ocean freight with the coordination and care your cargo deserves.</p>
+        <div class="hero-actions reveal" data-delay="3">
+          <a class="btn btn-red" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Talk to our team
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-ghost" href="#services">Explore services</a>
+        </div>
+        <ul class="hero-foot" aria-label="At a glance">
+          <li><strong>Since 1982</strong><span>Operating from Dubai</span></li>
+          <li><strong>Land · Air · Ocean</strong><span>Three freight routes</span></li>
+          <li><strong>Customs</strong><span>Brokerage &amp; clearance support</span></li>
+          <li><strong>Warehousing</strong><span>Storage, handling &amp; packing</span></li>
+        </ul>
+      </div>
+      <span class="scroll-cue" aria-hidden="true">Scroll</span>
+    </section>
+
+    <!-- Intro -->
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="wrap intro-grid">
+        <h2 id="intro-title" class="reveal">One partner across the freight journey.</h2>
+        <div class="intro-copy reveal" data-delay="1">
+          <p>From land transportation to freight forwarding, customs brokerage, warehousing and cargo care, Alnoon brings essential logistics services together.</p>
+          <ul class="chips" aria-label="Services">
+            <li>Land transport</li><li>Air freight</li><li>Ocean freight</li><li>Customs clearance</li><li>Warehousing</li><li>Industrial packaging</li><li>Removals</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core routes -->
+    <section class="section routes on-dark" id="services" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">Our services</p>
+            <h2 id="services-title">Choose the route. We’ll help with the rest.</h2>
+          </div>
+          <p class="reveal" data-delay="1">Explore our core freight services and the support that keeps cargo moving through each stage.</p>
+        </div>
+        <div class="route-grid">
+          <article class="route reveal">
+            <img src="assets/img/land.webp" srcset="assets/img/land-800.webp 800w, assets/img/land.webp 1400w" sizes="(max-width:820px) 100vw, 33vw" width="1400" height="1867" loading="lazy" alt="Container trucks travelling along a desert highway at golden hour">
+            <span class="route-num"><b>01</b> · Land</span>
+            <h3>Land transportation</h3>
+            <p>Container and loose cargo transport across the UAE.</p>
+            <a class="route-link" href="mailto:info@alnoonisft.com?subject=Land%20transport%20enquiry">Enquire about land transport <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="route reveal" data-delay="1">
+            <img src="assets/img/air.webp" srcset="assets/img/air-800.webp 800w, assets/img/air.webp 1400w" sizes="(max-width:820px) 100vw, 33vw" width="1400" height="1867" loading="lazy" alt="Cargo aircraft being loaded with air freight pallets at dusk">
+            <span class="route-num"><b>02</b> · Air</span>
+            <h3>Air freight</h3>
+            <p>Air cargo solutions for shipments moving on a tighter schedule.</p>
+            <a class="route-link" href="mailto:info@alnoonisft.com?subject=Air%20freight%20enquiry">Enquire about air freight <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="route reveal" data-delay="2">
+            <img src="assets/img/ocean.webp" srcset="assets/img/ocean-800.webp 800w, assets/img/ocean.webp 1400w" sizes="(max-width:820px) 100vw, 33vw" width="1400" height="1867" loading="lazy" alt="Aerial view of a loaded container ship heading toward a port">
+            <span class="route-num"><b>03</b> · Ocean</span>
+            <h3>Ocean freight</h3>
+            <p>Sea freight support for cargo moving through port and shipping networks.</p>
+            <a class="route-link" href="mailto:info@alnoonisft.com?subject=Ocean%20freight%20enquiry">Enquire about ocean freight <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Support services -->
+    <section class="section" id="support" aria-labelledby="support-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">Beyond the route</p>
+            <h2 id="support-title">Practical support at every stage.</h2>
+          </div>
+          <p class="reveal" data-delay="1">Our related logistics services help coordinate the details around your shipment.</p>
+        </div>
+        <div class="bento">
+          <article class="tile tile-feature reveal">
+            <div class="tile-media"><img src="assets/img/customs.webp" srcset="assets/img/customs-800.webp 800w, assets/img/customs.webp 1400w" sizes="(max-width:600px) 100vw, 50vw" width="1400" height="1050" loading="lazy" alt="A logistics professional reviewing shipping documents beside an open container at a port"></div>
+            <div class="tile-body">
+              <h3>Customs clearance</h3>
+              <p>Customs brokerage support to help shipments move through clearance.</p>
+              <a href="mailto:info@alnoonisft.com?subject=Customs%20clearance%20enquiry">Ask about clearance →</a>
+            </div>
+          </article>
+          <article class="tile tile-lg reveal" data-delay="1">
+            <div class="tile-media"><img src="assets/img/warehouse.webp" srcset="assets/img/warehouse-800.webp 800w, assets/img/warehouse.webp 1400w" sizes="(max-width:600px) 100vw, 50vw" width="1400" height="1050" loading="lazy" alt="A forklift moving a pallet between tall racks in a modern warehouse"></div>
+            <div class="tile-body">
+              <h3>Warehousing &amp; distribution</h3>
+              <p>Storage and distribution support between stages of the journey.</p>
+              <a href="mailto:info@alnoonisft.com?subject=Warehousing%20enquiry">Ask about warehousing →</a>
+            </div>
+          </article>
+          <article class="tile tile-md reveal">
+            <div class="tile-media"><img src="assets/img/handling.webp" srcset="assets/img/handling-800.webp 800w, assets/img/handling.webp 1400w" sizes="(max-width:600px) 100vw, 33vw" width="1400" height="1050" loading="lazy" alt="Workers strapping and wrapping cartons on a pallet"></div>
+            <div class="tile-body">
+              <h3>Cargo handling &amp; packing</h3>
+              <p>Careful cargo handling and packing for goods in transit.</p>
+              <a href="mailto:info@alnoonisft.com?subject=Cargo%20handling%20enquiry">Ask about handling →</a>
+            </div>
+          </article>
+          <article class="tile tile-md reveal" data-delay="1">
+            <div class="tile-media"><img src="assets/img/packaging.webp" srcset="assets/img/packaging-800.webp 800w, assets/img/packaging.webp 1400w" sizes="(max-width:600px) 100vw, 33vw" width="1400" height="1050" loading="lazy" alt="Industrial machinery being secured inside a wooden export crate"></div>
+            <div class="tile-body">
+              <h3>Industrial packaging</h3>
+              <p>Protective packaging for equipment and industrial cargo.</p>
+              <a href="mailto:info@alnoonisft.com?subject=Industrial%20packaging%20enquiry">Ask about packaging →</a>
+            </div>
+          </article>
+          <article class="tile tile-md reveal" data-delay="2">
+            <div class="tile-media"><img src="assets/img/removals.webp" srcset="assets/img/removals-800.webp 800w, assets/img/removals.webp 1400w" sizes="(max-width:600px) 100vw, 33vw" width="1400" height="1050" loading="lazy" alt="Movers carrying wrapped furniture and boxes into a removal truck"></div>
+            <div class="tile-body">
+              <h3>Removals</h3>
+              <p>Careful packing and moving support for household and office relocations.</p>
+              <a href="mailto:info@alnoonisft.com?subject=Removals%20enquiry">Ask about removals →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="section process" id="process" aria-labelledby="process-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="reveal">
+            <p class="eyebrow">How we work</p>
+            <h2 id="process-title">A clear path from enquiry to delivery.</h2>
+          </div>
+          <p class="reveal" data-delay="1">One team coordinates each step, so you always know where your shipment stands.</p>
+        </div>
+        <ol class="steps">
+          <li class="step"><span class="step-line" aria-hidden="true"></span><h3>Enquire</h3><p>Tell us your cargo type, origin and destination.</p></li>
+          <li class="step"><span class="step-line" aria-hidden="true"></span><h3>Plan the route</h3><p>We recommend road, air or ocean freight and the support your cargo needs.</p></li>
+          <li class="step"><span class="step-line" aria-hidden="true"></span><h3>Move &amp; clear</h3><p>We handle packing, transport and customs paperwork along the way.</p></li>
+          <li class="step"><span class="step-line" aria-hidden="true"></span><h3>Deliver</h3><p>Your goods arrive, or wait in storage until you need them.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="wrap about-grid">
+        <div class="about-media reveal">
+          <img src="assets/img/about.webp" srcset="assets/img/about-800.webp 800w, assets/img/about.webp 1400w" sizes="(max-width:820px) 100vw, 50vw" width="1400" height="1751" loading="lazy" alt="Aerial view of a container port at dusk with cranes and a berthed ship">
+          <div class="about-badge"><strong>1982</strong><span>Operations began in Dubai</span></div>
+        </div>
+        <div class="about-copy">
+          <p class="eyebrow reveal">About Alnoon</p>
+          <h2 id="about-title" class="reveal" data-delay="1">Built on experience. Focused on what’s next.</h2>
+          <p class="reveal" data-delay="2">Al Noon International Shipping, Forwarding and Land Transport is a Dubai-based organization that began operations in 1982. Our services span land transportation, air and ocean cargo handling, customs brokerage, warehousing and distribution, removals and industrial packaging.</p>
+          <p class="reveal" data-delay="2">Our team encourages independent thinking, innovation and close collaboration in service of our clients.</p>
+          <div class="stats reveal" data-delay="3">
+            <div class="stat"><strong><span data-years>40</span><sup>+</sup></strong><span>Years of service from Dubai, United Arab Emirates</span></div>
+            <div class="stat"><strong>8</strong><span>Logistics services, from freight routes to packaging and removals</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission -->
+    <section class="mission" aria-labelledby="mission-label">
+      <svg class="mission-routes" viewBox="0 0 1200 400" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 8">
+          <path d="M-20 320 C 240 120, 520 380, 820 160 S 1180 60, 1240 120"/>
+          <path d="M-20 380 C 300 260, 600 300, 900 220 S 1150 200, 1240 260"/>
+          <path d="M-20 80 C 200 200, 480 40, 760 120 S 1100 300, 1240 220"/>
+        </g>
+        <g fill="#fff"><circle cx="820" cy="160" r="5"/><circle cx="900" cy="220" r="5"/><circle cx="760" cy="120" r="5"/></g>
+      </svg>
+      <div class="wrap mission-inner">
+        <p class="eyebrow" id="mission-label">Our mission</p>
+        <blockquote class="reveal">To move goods with care, clarity and dependability—and earn trust with every shipment.</blockquote>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact on-dark" id="contact" aria-labelledby="contact-title">
+      <div class="contact-bg" aria-hidden="true"><img src="assets/img/contact-bg.webp" srcset="assets/img/contact-bg-1200.webp 1200w, assets/img/contact-bg.webp 2000w" sizes="100vw" width="2000" height="1125" loading="lazy" alt=""></div>
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow reveal">Get in touch</p>
+          <h2 id="contact-title" class="reveal" data-delay="1">Let’s move your shipment forward.</h2>
+          <p class="contact-lead reveal" data-delay="2">Speak with our Dubai team about land transport, freight forwarding, clearance or cargo handling.</p>
+          <a class="btn btn-red reveal" data-delay="3" href="mailto:info@alnoonisft.com?subject=Shipment%20enquiry">Email our team
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="contact-cards reveal" data-delay="1">
+          <a class="ccard" href="tel:+97143967044"><span class="ccard-label">Call us</span><span class="ccard-value">+971 4 396 7044</span></a>
+          <a class="ccard" href="mailto:info@alnoonisft.com"><span class="ccard-label">General enquiries</span><span class="ccard-value">info@alnoonisft.com</span></a>
+          <div class="ccard ccard-wide"><span class="ccard-label">Dubai office</span><span class="ccard-value">PO Box 6177, Dubai</span><span class="ccard-sub">Al Noon International Shipping, Forwarding and Land Transport · United Arab Emirates</span></div>
+          <div class="contact-tip">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+            <p><strong>Planning a shipment?</strong> Include your cargo type, origin and destination in your message so our team can direct your enquiry.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="footer"><div class="wrap footer-main"><p>Shipping, forwarding and transport services from Dubai, United Arab Emirates.</p><div class="footer-links"><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a href="tel:+97143967044">Call us</a></div></div><div class="footer-bottom"><div class="wrap"><span>© <span id="year"></span> Alnoon International</span><span>Shipping · Forwarding · Transport</span></div></div></footer>
-  <script>(function(){var b=document.querySelector('.menu'),n=document.querySelector('.nav-items');b.addEventListener('click',function(){var open=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',String(!open));b.setAttribute('aria-label',open?'Open navigation':'Close navigation');n.classList.toggle('open',!open)});n.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){n.classList.remove('open');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Open navigation')})});document.getElementById('year').textContent=new Date().getFullYear()})();</script>
+
+  <footer class="footer">
+    <div class="wrap footer-main">
+      <a class="footer-logo" href="#home" aria-label="Back to top"><img src="assets/alnoonisftlogo.png" width="368" height="70" alt="Alnoon International" loading="lazy"></a>
+      <ul class="footer-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">How we work</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="tel:+97143967044">+971 4 396 7044</a></li>
+      </ul>
+    </div>
+    <div class="footer-bottom">
+      <div class="wrap"><span>© <span id="year">2026</span> Alnoon International</span><span>Shipping, Forwarding &amp; Transport · Dubai, United Arab Emirates</span></div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
